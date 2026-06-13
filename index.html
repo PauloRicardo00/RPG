@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mochila Arcana de Valdrik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="painelJanela">
+    <span id="infoDimensoes">🖥️ Janela: carregando...</span>
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-rune">⚔️</div>
+      <div>
+        <h1>Mochila Arcana de Valdrik</h1>
+        <p class="subtitle">Sistema de Inventário da Vila de Valirian</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div id="areaResultado"></div>
+
+    <section class="painel-acoes">
+      <button id="btnDesconto" class="btn btn-magic">✨ Pechincha Arcana (−10%)</button>
+      <button id="btnFiltrarPocoes" class="btn btn-filter">🧪 Visão Alquímica (Só Poções)</button>
+      <button id="btnMostrarTodos" class="btn btn-reset">📦 Mostrar Todos</button>
+      <button id="btnContarOuro" class="btn btn-gold">💰 Contar Ouro</button>
+    </section>
+
+    <section>
+      <h2 class="section-title">📦 Inventário da Mochila</h2>
+      <div id="containerMochila" class="grid-inventario"></div>
+    </section>
+
+    <section class="secao-formulario">
+      <h2 class="section-title">🏪 Comprar Novo Item</h2>
+      <form id="formCompra" novalidate>
+        <div class="form-grid">
+          <div class="campo">
+            <label for="inputNome">Nome do Item</label>
+            <input type="text" id="inputNome" placeholder="Ex: Poção de Fogo" required />
+          </div>
+          <div class="campo">
+            <label for="inputPreco">Preço (ouro)</label>
+            <input type="number" id="inputPreco" placeholder="Ex: 120" min="0" required />
+          </div>
+          <div class="campo">
+            <label for="inputCategoria">Categoria</label>
+            <input type="text" id="inputCategoria" placeholder="Ex: Poções / Armas" required />
+          </div>
+          <div class="campo">
+            <label for="inputQuantidade">Quantidade</label>
+            <input type="number" id="inputQuantidade" placeholder="Ex: 3" min="1" required />
+          </div>
+          <div class="campo">
+            <label for="inputImagem">Imagem (arquivo)</label>
+            <input type="text" id="inputImagem" placeholder="Ex: 1.jpg" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-comprar">⚔️ Guardar na Mochila</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🏰 Vila de Valirian &mdash; SENAI · Desenvolvimento Web Front-End</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
